@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Best Teacher</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            text-align: center;
+            background: #eee5d8;
+            padding: 30px 15px;
+            margin: 0;
+            color: #594936;
+        }
+
+        .container {
+            background: #fffaf1;
+            padding: 30px 25px;
+            border-radius: 15px;
+            max-width: 450px;
+            margin: auto;
+            border: 1px solid #d8c5a9;
+            box-shadow: 0 8px 25px #806b5025;
+        }
+
+        .decoration {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #806344;
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #a28b70;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        .line {
+            width: 65px;
+            height: 2px;
+            background: #c4a77d;
+            margin: 20px auto;
+        }
+
+        .letter {
+            background: #f8f0e4;
+            padding: 25px 20px;
+            border-radius: 10px;
+            text-align: left;
+            line-height: 1.9;
+            font-size: 15px;
+            color: #594936;
+            border: 1px solid #e4d4bd;
+        }
+
+        .letter h3 {
+            color: #806344;
+            font-size: 19px;
+        }
+
+        .signature {
+            text-align: right;
+            color: #806344;
+            font-style: italic;
+            margin-top: 25px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #a28b70;
+            font-size: 12px;
+        }
+
+        #qrcode {
+            display: flex;
+            justify-content: center;
+            margin: 25px auto;
+            padding: 15px;
+            background: white;
+            width: fit-content;
+            border: 1px solid #d8c5a9;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #806344;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #594936;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="decoration">🤎 ✦ 🤎</div>
+
+    <h2>For My Best Teacher</h2>
+
+
+    <div class="line"></div>
+
+    <div class="letter">
+
+        <h3>Dear Ma'am Kc',</h3>
+
+        <p>
+            Thank you for being more than just a teacher.
+            Thank you for your patience, understanding,
+            guidance, and dedication in teaching us.
+        </p>
+
+        <p>
+            We appreciate all your efforts to help us
+            learn and become better students.
+        </p>
+
+        <p>
+            You inspire us through your hard work
+            and commitment.
+        </p>
+
+        <p>
+            We are truly grateful to have a teacher
+            like you.
+        </p>
+
+        <p>
+            Best teacher ever! Dadalhin ko po ang lahat
+            ng itinuro ninyo sa amin.
+        </p>
+
+        <p>
+            Thank you sa lahat, Ma'am.
+        </p>
+
+    </div>
+
+
+</div>
+
+<script>
+    let letter = `Dear Ma'am Kc,
+
+Thank you for being more than just a teacher.
+Thank you for your patience, understanding,
+guidance, and dedication in teaching us.
+
+We appreciate all your efforts to help us
+learn and become better students.
+
+You inspire us through your hard work
+and commitment.
+
+We are truly grateful to have a teacher
+like you.
+
+Best teacher ever! Dadalhin ko po ang lahat
+ng itinuro ninyo sa amin.
+
+Thank you sa lahat, Ma'am.
+
+With love and gratitude,
+Your Student`;
+
+    let qr = new QRCode(document.createElement("div"), {
+        text: letter,
+        width: 250,
+        height: 250
+    });
+</script>
+
+</body>
+</html>
